@@ -1,0 +1,17 @@
+{
+  "name": "day-light",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Daylight｜每日拾光 - 一个手机端优先的轻量心情记录工具",
+  "scripts": {
+    "dev": "next dev --port 3001",
+    "build": "next build",
+    "start": "next start --port 3001"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "next": "^16.2.2",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
+  }
+}
